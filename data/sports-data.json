@@ -7,13 +7,13 @@
       "competition": "Men's Test",
       "current_holder": "South Africa",
       "current_since": "2026-10-18",
-      "current_defences": 2,
+      "current_defences": 3,
       "transfers": 216,
-      "total_defences": 406,
+      "total_defences": 407,
       "next_defence": {
-        "date": "2026-11-23",
+        "date": "2026-12-17",
         "end_date": null,
-        "opponent": "Bangladesh",
+        "opponent": "England",
         "venue": "Centurion",
         "status": "Scheduled"
       }
@@ -441,6 +441,21 @@
       "outcome": "Defence",
       "holder_after": "England",
       "venue": "Hobart",
+      "source_url": null,
+      "notes": null
+    },
+    {
+      "championship": "Charles Bannerman Belt",
+      "date": "2026-11-25",
+      "fixture_start_date": "2026-11-23",
+      "fixture_end_date": "2026-11-25",
+      "holder_before": "South Africa",
+      "challenger": "Bangladesh",
+      "result_type": "Holder win",
+      "result_score": "def Bangladesh by Innings and 219 runs",
+      "outcome": "Defence",
+      "holder_after": "South Africa",
+      "venue": "Centurion",
       "source_url": null,
       "notes": null
     }
