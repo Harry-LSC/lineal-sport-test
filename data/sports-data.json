@@ -5,16 +5,16 @@
       "championship": "Charles Bannerman Belt",
       "sport": "Cricket",
       "competition": "Men's Test",
-      "current_holder": "England",
-      "current_since": "2026-12-20",
+      "current_holder": "South Africa",
+      "current_since": "2026-12-29",
       "current_defences": 0,
-      "transfers": 217,
+      "transfers": 218,
       "total_defences": 407,
       "next_defence": {
-        "date": "2026-12-26",
-        "end_date": "2026-12-30",
-        "opponent": "South Africa",
-        "venue": "SuperSport Park · Centurion",
+        "date": "2027-01-03",
+        "end_date": "2027-01-07",
+        "opponent": "England",
+        "venue": "YesPlay Newlands Cricket Ground · Cape Town",
         "status": "Scheduled"
       }
     },
@@ -78,7 +78,13 @@
       "current_defences": 1,
       "transfers": 89,
       "total_defences": 152,
-      "next_defence": null
+      "next_defence": {
+        "date": "2027-06-09",
+        "end_date": null,
+        "opponent": "Nepal",
+        "venue": "Wormsley Cricket Ground · Wormsley",
+        "status": "Scheduled"
+      }
     },
     {
       "championship": "Rebecca Rolls Ribbon",
@@ -517,6 +523,21 @@
       "holder_after": "Australia",
       "venue": "Rangiri Dambulla International Stadium · Dambulla",
       "source_url": "https://www.cricket.com.au/news/4626454/australia-sri-lanka-third-odi-dambulla-report-scores-highlights-ellyse-perry-record-breaking-odi-century-phoebe-litchfield",
+      "notes": null
+    },
+    {
+      "championship": "Charles Bannerman Belt",
+      "date": "2026-12-29",
+      "fixture_start_date": "2026-12-26",
+      "fixture_end_date": "2026-12-29",
+      "holder_before": "England",
+      "challenger": "South Africa",
+      "result_type": "Challenger win",
+      "result_score": "South Africa won by 191 runs",
+      "outcome": "Transfer",
+      "holder_after": "South Africa",
+      "venue": "SuperSport Park · Centurion",
+      "source_url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-bounce-back-with-a-stellar-win-in-centurion",
       "notes": null
     }
   ]
